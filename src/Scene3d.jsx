@@ -25,7 +25,7 @@ export default function Scene3D() {
           {/* Left & right — only 3 total so it stays calm */}
 {/* Left & right — only 3 total so it stays calm */}
 <FloatingModel url={starUrl}   position={[-4.2,  1.8, 0]} scale={0.42} rotation={[Math.PI / 2 - 0.35, 0.35, 0.2]} speed={1.2} />
-<FloatingModel url={spiralUrl} position={[ 3.0,  .6, 0]} scale={1.1}  rotation={[0, Math.PI / 2, 0]} speed={1.5} />
+<FloatingModel url={spiralUrl} position={[4.3, 0.8, 0]} scale={1.1} rotation={[0, Math.PI / 2, 0]} speed={1.5} />
 <FloatingModel url={crossUrl}  position={[-3.9, -1.2, 0]} scale={3.5}  rotation={[0.5, 0.8, -0.4]} speed={1.3} />
 <FloatingModel url={starUrl} position={[4.1, -1.8, 0]} scale={0.28} rotation={[Math.PI / 2 + 0.25, -0.4, 0.3]} speed={1.6} />
         </Suspense>

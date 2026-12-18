@@ -42,17 +42,16 @@ export default function SignUp() {
     <div className="page-wrapper">
       <Scene3D />
       <div className="bg-decorations" aria-hidden="true">
-        <img src={otherStarPng}  alt="" className="deco p-1" />
-        <img src={longCrossPng}  alt="" className="deco p-2" />
-        <img src={loopySwirlPng} alt="" className="deco p-3" />
-        <img src={starPng}       alt="" className="deco p-4" />
-        <img src={longCrossPng}  alt="" className="deco p-5" />
-        <img src={longCrossPng}  alt="" className="deco p-6" />
-        <img src={starPng}       alt="" className="deco p-7" />
-        <img src={otherStarPng}  alt="" className="deco p-8" />
-        <img src={loopySwirlPng} alt="" className="deco p-9" />
-        <img src={starPng}       alt="" className="deco p-11" />
-        <img src={otherStarPng}  alt="" className="deco p-13" />
+        <img src={longCrossPng}  alt="" className="deco auth-1" />
+        <img src={otherStarPng}  alt="" className="deco auth-2" />
+        <img src={loopySwirlPng} alt="" className="deco auth-3" />
+        <img src={starPng}       alt="" className="deco auth-4" />
+        <img src={longCrossPng}  alt="" className="deco auth-5" />
+
+        <img src={longCrossPng}  alt="" className="deco auth-6" />
+        <img src={starPng}       alt="" className="deco auth-7" />
+        <img src={longCrossPng}  alt="" className="deco auth-8" />
+        <img src={loopySwirlPng} alt="" className="deco auth-9" />
       </div>
 
       <form className="card" onSubmit={handleSubmit} noValidate>

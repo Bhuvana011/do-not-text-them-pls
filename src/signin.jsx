@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { supabase } from './supabase'
+import { useNavigate } from 'react-router-dom'
 
 import Scene3D from './Scene3D'
 import starPng from './assets/star.png'
@@ -8,6 +9,7 @@ import longCrossPng from './assets/long-cross.png'
 import loopySwirlPng from './assets/loopy-swirl.png'
 
 export default function SignUp() {
+  const navigate = useNavigate()
   const [message, setMessage] = useState('')
   const [pwError, setPwError] = useState('')
 
@@ -35,7 +37,11 @@ export default function SignUp() {
         }
       }
     })
-    setMessage(error ? error.message : "You're in! Don't text them.")
+    if (error) {
+      setMessage(error.message)
+    } else {
+      navigate('/home')
+    }
   }
 
   return (

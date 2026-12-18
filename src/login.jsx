@@ -38,6 +38,12 @@ export default function SignIn() {
     })
 
     setMessage(error ? error.message : "You're back in! Still don't text them.")
+
+    if (error) {
+      setMessage(error.message)
+    } else {
+      navigate('/home')
+    }
   }
 
   return (

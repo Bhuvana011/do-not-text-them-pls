@@ -95,7 +95,7 @@ function getComparisonSlides(totalHours) {
 }
 export default function Home() {
   const navigate = useNavigate()
-  const [username, setUsername] = useState('friend')
+  const [username, setUsername] = useState('bro')
   const [lastTextedAt, setLastTextedAt] = useState(null)
   const [now, setNow] = useState(Date.now())
   const [toast, setToast] = useState('')
@@ -265,7 +265,9 @@ export default function Home() {
           <button type="button" className="nav-pill" onClick={() => navigate('/doggo')}>
                 doggo
           </button>
-          <button type="button" className="nav-pill">post-its</button>
+          <button type="button" className="nav-pill" onClick={() => navigate('/affirmations')}>
+            post its
+          </button>
         </nav>
       </header>
 

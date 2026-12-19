@@ -386,8 +386,19 @@ export default function Memories() {
 
       <header className="home-nav">
         <span className="home-greeting">
-          {showUpload ? "i'm proud of you" : 'you are splendid'}
+          {showUpload ? "you deserve good things" : 'you are splendid'}
         </span>
+        <div className="nav-star-track">
+          <button
+            type="button"
+            className="nav-racing-star"
+            //onClick={() => navigate('/secret')}
+            title="click me :o"
+            aria-label="secret star"
+          >
+            <img src={starPng} alt="" />
+          </button>
+        </div>
 
         <nav className="home-nav-links">
           <button type="button" className="nav-pill" onClick={() => navigate('/home')}>
@@ -396,7 +407,9 @@ export default function Memories() {
           <button type="button" className="nav-pill" onClick={() => navigate('/doggo')}>
             doggo
           </button>
-          <button type="button" className="nav-pill">post-its</button>
+          <button type="button" className="nav-pill" onClick={() => navigate('/affirmations')}>
+            post its
+          </button>
         </nav>
       </header>
 

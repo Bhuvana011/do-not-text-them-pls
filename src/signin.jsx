@@ -26,7 +26,6 @@ export default function SignUp() {
     const hoursAgo = Number(f.days || 0) * 24 + Number(f.hours || 0)
     const lastTexted = new Date(Date.now() - hoursAgo * 3600000)
 
-    setMessage('Signing up...')
     const { error } = await supabase.auth.signUp({
       email: f.email,
       password: f.password,

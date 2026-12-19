@@ -75,8 +75,8 @@ function getComparisonSlides(totalHours) {
     const moonPct = Math.min(100, Math.round((hrs / 708) * 100))
 
     return [
-      [`${simpsonsPct}% of all the simpsons`, `sailing the atlantic ${times(atlantic)}`],
-      [`reading ${books} whole books`, `${moonPct}% of a full moon cycle`],
+      [`${simpsonsPct} percent of all the simpsons`, `sailing the atlantic ${times(atlantic)}`],
+      [`reading ${books} whole books`, `${moonPct} percent of a full moon cycle`],
       [`${days} days of main character energy`, `building a whole new personality`],
     ]
   }
@@ -259,10 +259,12 @@ export default function Home() {
           </button>
         </div>
         <nav className="home-nav-links">
-          <button type="button" className="nav-pill">memories</button>
+          <button type="button" className="nav-pill" onClick={() => navigate('/memories')}>
+              memories
+          </button>
           <button type="button" className="nav-pill" onClick={() => navigate('/doggo')}>
                 doggo
-            </button>
+          </button>
           <button type="button" className="nav-pill">post-its</button>
         </nav>
       </header>

@@ -216,7 +216,9 @@ export default function Doggo() {
         <span className="home-greeting">i&apos;m proud of you</span>
 
         <nav className="home-nav-links">
-          <button type="button" className="nav-pill">memories</button>
+          <button type="button" className="nav-pill" onClick={() => navigate('/memories')}>
+            memories
+          </button>
           <button type="button" className="nav-pill" onClick={() => navigate('/home')}>
             home
           </button>

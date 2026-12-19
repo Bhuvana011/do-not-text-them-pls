@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { supabase } from './supabase'
 import { useNavigate } from 'react-router-dom'
 
-import Scene3D from './Scene3D'
+import Scene3D from './Scene3d'
 import starPng from './assets/star.png'
 import otherStarPng from './assets/other-star.png'
 import longCrossPng from './assets/long-cross.png'

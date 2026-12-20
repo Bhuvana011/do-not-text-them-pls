@@ -45,10 +45,16 @@ function resizeImage(file, maxSize = 200) {
 
 export default function Secret() {
   const [userId, setUserId] = useState(null)
-  const [name, setName] = useState('NAME')
+  const [name, setName] = useState(() => localStorage.getItem('secret_name') || 'NAME')
   const [editingName, setEditingName] = useState(false)
-  const [pfp, setPfp] = useState('')
-  const [messages, setMessages] = useState([])
+  const [pfp, setPfp] = useState(() => localStorage.getItem('secret_pfp') || '')
+  const [messages, setMessages] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('secret_messages')) || []
+    } catch {
+      return []
+    }
+  })
   const [input, setInput] = useState('')
   const [contextMenu, setContextMenu] = useState(null)
 
@@ -90,15 +96,24 @@ const decosRef = useRef(null)
   }, [])
 
   const saveToSupabase = async (updates) => {
+    const nextName = updates.contact_name ?? name
+    const nextPfp = updates.pfp_url ?? pfp
+    const nextMessages = updates.messages ?? messages
+
+    // Save locally right away so switching pages never resets it
+    localStorage.setItem('secret_name', nextName)
+    localStorage.setItem('secret_pfp', nextPfp)
+    localStorage.setItem('secret_messages', JSON.stringify(nextMessages))
+
     if (!userId) return
-    await supabase.from('secret_chats').upsert({
+    const { error } = await supabase.from('secret_chats').upsert({
       user_id: userId,
-      contact_name: name,
-      pfp_url: pfp,
-      messages,
-      ...updates,
+      contact_name: nextName,
+      pfp_url: nextPfp,
+      messages: nextMessages,
       updated_at: new Date().toISOString(),
     })
+    if (error) console.error('Secret chat save error:', error)
   }
 
   const handlePfpChange = async (e) => {

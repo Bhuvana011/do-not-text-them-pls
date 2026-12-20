@@ -17,6 +17,11 @@
 * {
   box-sizing: border-box;
 }
+::selection {
+  background: #e5e7eb;
+  color: #000000;
+  -webkit-text-fill-color: #000000;
+}
 
 body {
   margin: 0;
@@ -204,6 +209,7 @@ label,
   display: grid;
   gap: 8px;
 }
+
 
 input {
   width: 100%;

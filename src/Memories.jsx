@@ -392,7 +392,7 @@ export default function Memories() {
           <button
             type="button"
             className="nav-racing-star"
-            //onClick={() => navigate('/secret')}
+            onClick={() => navigate('/secret')}
             title="click me :o"
             aria-label="secret star"
           >

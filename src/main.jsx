@@ -9,6 +9,7 @@ import Home from './Home'
 import Doggo from './Doggo'
 import Memories from './Memories'
 import Affirmations from './Affirmations'
+import Secret from './secret'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -21,6 +22,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/doggo" element={<Doggo />} />
         <Route path="/memories" element={<Memories />} />
         <Route path="/affirmations" element={<Affirmations />} />
+        <Route path="/secret" element={<Secret />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>,

@@ -1514,3 +1514,371 @@ button:hover {
 .a-deco-11 { bottom: 9%;  left: 38%;   width: 24px; animation-delay: 1.6s; }
 .a-deco-12 { top: 32%;    right: 18%; width: 18px; animation-delay: 0.6s; }
 .a-deco-13 { top: 56%;    right: 26%; width: 24px; animation-delay: 1.3s; }
+
+/* SECRET CHAT PAGE */
+.secret-nav {
+  width: 100%;
+  background: #000000;
+  border-bottom: 1.5px solid #ffffff;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.secret-nav-title {
+  color: #ffffff;
+  font-family: 'Besxov', Georgia, serif;
+  font-size: 1.8rem;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
+  white-space: nowrap;
+}
+
+.secret-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.secret-nav-pill {
+  background: #ffffff;
+  color: #000000;
+  text-decoration: none;
+  font-family: 'Besxov', Georgia, serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
+  -webkit-text-stroke: 0.6px #000000;
+  padding: 6px 18px;
+  border-radius: 10px;
+  white-space: nowrap;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.secret-nav-pill:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+.secret-page {
+  min-height: 100vh;
+  background: #000000;
+  display: flex;
+  flex-direction: column;
+}
+
+.secret-main {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+  overflow: hidden;
+}
+
+.secret-bg-decos {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+.secret-bg-decos .deco {
+  transition: translate 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: translate;
+}
+
+/* Left side decos */
+.s-deco-1  { top: 4%;     left: 3%;    width: 44px; animation-delay: 0.2s; }
+.s-deco-2  { top: 10%;    left: 17%;   width: 22px; animation-delay: 0.8s; }
+.s-deco-3  { top: 38%;    left: 9%;    width: 22px; animation-delay: 1.3s; }
+.s-deco-4  { top: 53%;    left: 2.5%;  width: 32px; animation-delay: 0.5s; }
+.s-deco-5  { top: 56%;    left: 16%;   width: 38px; animation-delay: 1.1s; }
+.s-deco-6  { bottom: 13%; left: 6%;    width: 32px; animation-delay: 0.7s; }
+.s-deco-7  { bottom: 6%;  left: 17.5%; width: 22px; animation-delay: 1.5s; }
+
+/* Right side decos */
+.s-deco-8  { top: 14%;    right: 13.5%; width: 38px; animation-delay: 0.4s; }
+.s-deco-9  { top: 18%;    right: 3.5%;  width: 32px; animation-delay: 1.0s; }
+.s-deco-10 { top: 36%;    right: 16.5%; width: 22px; animation-delay: 1.6s; }
+.s-deco-11 { top: 53%;    right: 8.5%;  width: 22px; animation-delay: 0.6s; }
+.s-deco-12 { bottom: 25%; right: 13.5%; width: 32px; animation-delay: 1.2s; }
+.s-deco-13 { bottom: 9%;  right: 16.5%; width: 22px; animation-delay: 0.9s; }
+.s-deco-14 { bottom: 6%;  right: 3.5%;  width: 40px; animation-delay: 1.4s; }
+
+.secret-card {
+  position: relative;
+  z-index: 2;
+  width: min(600px, 90vw);
+  height: min(680px, 82vh);
+  background: #ffffff;
+  border-radius: 38px;
+  padding: 28px 34px 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.secret-pfp:hover {
+  transform: scale(1.05);
+}
+
+.secret-pfp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+
+.secret-messages {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 18px;
+  padding: 4px 2px 16px;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* Edge */
+}
+
+.secret-messages::-webkit-scrollbar {
+  display: none; /* Chrome / Safari */
+}
+
+
+
+
+
+.secret-bubble {
+  max-width: 92%;
+  background: #007aff;
+  color: #000000;
+  font-family: 'Besxov', Georgia, serif;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+  text-transform: lowercase;
+  -webkit-text-stroke: 0.7px #000000;
+  text-align: center;
+  padding: 14px 28px;
+  border-radius: 26px;
+  word-break: break-word;
+  cursor: context-menu;
+}
+
+
+
+
+
+
+
+.secret-card .secret-pfp {
+  width: 58px;
+  min-width: 58px;
+  max-width: 58px;
+  height: 58px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  background: #9ec0ff;
+  color: #ffffff;
+  border: 2px solid #e5edff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+  flex: 0 0 58px;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.secret-card .secret-pfp:hover {
+  transform: scale(1.05);
+  filter: brightness(0.92);
+}
+
+
+
+.secret-name-row:hover {
+  background: #f3f4f6;
+}
+
+.secret-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #ececec;
+}
+
+.secret-name-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.secret-name {
+  margin: 0;
+  line-height: 1;
+  transform: translateY(2px); /* cancels out the invisible bottom font space */
+}
+
+.secret-edit-icon {
+  color: #9ca3af;
+  flex-shrink: 0;
+  opacity: 0;
+  transform: translateY(-1px);
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.secret-name-row:hover .secret-edit-icon {
+  opacity: 1;
+  color: #111111;
+}
+
+.secret-name,
+.secret-name-input {
+  margin: 0;
+  color: #000000;
+  font-family: 'Besxov', Georgia, serif;
+  font-size: 1.45rem;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
+  -webkit-text-stroke: 0.6px #000000;
+}
+
+.secret-name-input {
+  border: none;
+  border-bottom: 2px solid #000000;
+  outline: none;
+  background: transparent;
+  width: 180px;
+  text-align: center;
+}
+
+.secret-date {
+  text-align: center;
+  color: #6b7280;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  margin: 2px 0 14px 0;
+}
+.secret-input-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1.5px solid #d4d4d4;
+  border-radius: 14px;
+  padding: 6px 16px 6px 18px;
+  margin-top: 10px;
+}
+
+.secret-card .secret-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 6px 0;
+  margin: 0;
+  color: #111111;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  -webkit-text-stroke: 0;
+}
+
+.secret-card .secret-input::placeholder {
+  color: #9ca3af;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+  text-transform: none;
+  -webkit-text-stroke: 0;
+}
+
+.secret-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #000000;
+  font-family: 'Besxov', Georgia, serif;
+  font-size: 1.02rem;
+  letter-spacing: 0.03em;
+  text-transform: lowercase;
+  -webkit-text-stroke: 0.5px #000000;
+}
+
+.secret-input::placeholder {
+  color: transparent;
+}
+
+
+
+.secret-card .secret-send-btn {
+  width: 38px;
+  min-width: 38px;
+  max-width: 38px;
+  height: 38px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  border: none;
+  background: #c4c4c4;
+  color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex: 0 0 38px;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.secret-send-btn:hover {
+  background: #007aff;
+  color: #ffffff;
+  transform: scale(1.06);
+}
+
+.secret-context-menu {
+  position: fixed;
+  z-index: 100;
+  background: #111111;
+  border: 1px solid #333333;
+  border-radius: 10px;
+  padding: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.secret-context-menu button {
+  background: transparent;
+  border: none;
+  color: #ff4d4f;
+  font-family: 'Besxov', Georgia, serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.secret-context-menu button:hover {
+  background: rgba(255, 77, 79, 0.15);
+}

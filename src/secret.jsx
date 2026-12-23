@@ -185,7 +185,6 @@ const decosRef = useRef(null)
     })
   }
 
-  const displayDate = messages[0]?.date || new Date().toLocaleDateString('en-US')
 
   return (
     <div className="secret-page">
@@ -258,19 +257,30 @@ const decosRef = useRef(null)
             )}
           </header>
 
-          <div className="secret-date">{displayDate}</div>
+          
 
           <div className="secret-messages">
-            {messages.map((msg) => (
-              <div
-                key={msg.id}
-                className="secret-bubble"
-                onContextMenu={(e) => handleRightClick(e, msg.id)}
-                title="Right-click to delete"
-              >
-                {msg.text}
+            {messages.length === 0 && (
+              <div className="secret-date">
+                {new Date().toLocaleDateString('en-US')}
               </div>
-            ))}
+            )}
+
+            {messages.map((msg, i) => {
+              const showDate = i === 0 || messages[i - 1].date !== msg.date
+              return (
+                <div key={msg.id} className="secret-msg-group">
+                  {showDate && <div className="secret-date">{msg.date}</div>}
+                  <div
+                    className="secret-bubble"
+                    onContextMenu={(e) => handleRightClick(e, msg.id)}
+                    title="Right-click to delete"
+                  >
+                    {msg.text}
+                  </div>
+                </div>
+              )
+            })}
             <div ref={endRef} />
           </div>
 
